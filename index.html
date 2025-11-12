@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лендинг для увеличения числа заявок на 30%">
+    <title>DigitalProduct - Премиум решение для вашего бизнеса</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">🚀</span>
+                    <span class="logo-text">DigitalProduct</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#features">Возможности</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#contact" class="btn-nav">Начать</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Превратите вашу идею в
+                        <span class="gradient-text">успешный продукт</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Мощное решение для создания, управления и масштабирования вашего цифрового бизнеса. 
+                        Присоединяйтесь к тысячам довольных клиентов уже сегодня.
+                    </p>
+                    <div class="hero-cta">
+                        <form class="email-form" id="heroForm" action="php/submit.php" method="POST">
+                            <input 
+                                type="email" 
+                                name="email" 
+                                placeholder="Введите ваш email" 
+                                required
+                                class="email-input"
+                            >
+                            <button type="submit" class="btn-primary">
+                                Начать бесплатно
+                            </button>
+                        </form>
+                        <p class="form-note">✨ Без кредитной карты • 14 дней бесплатно</p>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">10K+</div>
+                            <div class="stat-label">Активных пользователей</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Удовлетворенность</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Поддержка</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-wrapper">
+                        <div class="floating-card card-1">
+                            <div class="card-icon">📊</div>
+                            <div class="card-text">Аналитика</div>
+                            <div class="card-value">+24%</div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-icon">⚡</div>
+                            <div class="card-text">Скорость</div>
+                            <div class="card-value">0.2s</div>
+                        </div>
+                        <div class="floating-card card-3">
+                            <div class="card-icon">🔒</div>
+                            <div class="card-text">Безопасность</div>
+                            <div class="card-value">99.9%</div>
+                        </div>
+                        <div class="main-hero-image">
+                            <div class="dashboard-preview">
+                                <div class="dashboard-header">
+                                    <div class="dashboard-header-content">
+                                        <div class="header-dots">
+                                            <span class="dot dot-red"></span>
+                                            <span class="dot dot-yellow"></span>
+                                            <span class="dot dot-green"></span>
+                                        </div>
+                                        <div class="header-title">Dashboard</div>
+                                        <div class="header-menu">☰</div>
+                                    </div>
+                                </div>
+                                <div class="dashboard-content">
+                                    <div class="dashboard-chart">
+                                        <div class="chart-header">
+                                            <span class="chart-title">Продажи</span>
+                                            <span class="chart-period">За месяц</span>
+                                        </div>
+                                        <div class="chart-bars">
+                                            <div class="chart-bar" style="height: 40%"></div>
+                                            <div class="chart-bar" style="height: 70%"></div>
+                                            <div class="chart-bar" style="height: 55%"></div>
+                                            <div class="chart-bar" style="height: 85%"></div>
+                                            <div class="chart-bar" style="height: 60%"></div>
+                                            <div class="chart-bar" style="height: 90%"></div>
+                                            <div class="chart-bar" style="height: 75%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="dashboard-stats">
+                                        <div class="dashboard-stat">
+                                            <div class="stat-icon">👥</div>
+                                            <div class="stat-info">
+                                                <div class="stat-value">1.2K</div>
+                                                <div class="stat-label">Пользователи</div>
+                                            </div>
+                                        </div>
+                                        <div class="dashboard-stat">
+                                            <div class="stat-icon">💰</div>
+                                            <div class="stat-info">
+                                                <div class="stat-value">₽45K</div>
+                                                <div class="stat-label">Доход</div>
+                                            </div>
+                                        </div>
+                                        <div class="dashboard-stat">
+                                            <div class="stat-icon">📈</div>
+                                            <div class="stat-info">
+                                                <div class="stat-value">+12%</div>
+                                                <div class="stat-label">Рост</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <p class="section-subtitle">Все необходимое для успеха вашего бизнеса в одном месте</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Молниеносная скорость</h3>
+                    <p class="feature-description">
+                        Оптимизированная архитектура обеспечивает максимальную производительность 
+                        и быструю загрузку страниц.
+                    </p>
+                </div>
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Безопасность данных</h3>
+                    <p class="feature-description">
+                        Защита уровня банка с шифрованием данных и регулярными аудитами безопасности.
+                    </p>
+                </div>
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Детальная аналитика</h3>
+                    <p class="feature-description">
+                        Получайте глубокие инсайты о вашем бизнесе с помощью продвинутой аналитики 
+                        в реальном времени.
+                    </p>
+                </div>
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="feature-title">Гибкая настройка</h3>
+                    <p class="feature-description">
+                        Адаптируйте платформу под свои нужды с помощью мощных инструментов кастомизации.
+                    </p>
+                </div>
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">🌐</div>
+                    <h3 class="feature-title">Масштабируемость</h3>
+                    <p class="feature-description">
+                        Растите без ограничений. Наша инфраструктура масштабируется вместе с вашим бизнесом.
+                    </p>
+                </div>
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">💬</div>
+                    <h3 class="feature-title">Поддержка 24/7</h3>
+                    <p class="feature-description">
+                        Наша команда экспертов всегда готова помочь вам в любое время суток.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Посмотрите, как это работает</h2>
+                <p class="section-subtitle">Интуитивный интерфейс и мощный функционал</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-animate>
+                    <div class="gallery-image">
+                        <div class="screenshot screenshot-1">
+                            <div class="screenshot-content">
+                                <div class="screenshot-header">
+                                    <div class="screenshot-header-dots">
+                                        <span class="dot dot-red"></span>
+                                        <span class="dot dot-yellow"></span>
+                                        <span class="dot dot-green"></span>
+                                    </div>
+                                    <div class="screenshot-header-title">Панель управления</div>
+                                </div>
+                                <div class="screenshot-body">
+                                    <div class="screenshot-sidebar">
+                                        <div class="sidebar-item active">
+                                            <span class="sidebar-icon">📊</span>
+                                            <span class="sidebar-text">Дашборд</span>
+                                        </div>
+                                        <div class="sidebar-item">
+                                            <span class="sidebar-icon">📈</span>
+                                            <span class="sidebar-text">Аналитика</span>
+                                        </div>
+                                        <div class="sidebar-item">
+                                            <span class="sidebar-icon">👥</span>
+                                            <span class="sidebar-text">Пользователи</span>
+                                        </div>
+                                        <div class="sidebar-item">
+                                            <span class="sidebar-icon">⚙️</span>
+                                            <span class="sidebar-text">Настройки</span>
+                                        </div>
+                                    </div>
+                                    <div class="screenshot-main">
+                                        <div class="main-header">
+                                            <h4 class="main-title">Обзор проекта</h4>
+                                            <div class="main-badge">Активно</div>
+                                        </div>
+                                        <div class="main-cards">
+                                            <div class="main-card">
+                                                <div class="card-icon-small">💰</div>
+                                                <div class="card-info">
+                                                    <div class="card-value">₽125K</div>
+                                                    <div class="card-label">Доход</div>
+                                                </div>
+                                            </div>
+                                            <div class="main-card">
+                                                <div class="card-icon-small">👥</div>
+                                                <div class="card-info">
+                                                    <div class="card-value">2.4K</div>
+                                                    <div class="card-label">Клиенты</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-badge">Desktop</div>
+                    </div>
+                    <h3 class="gallery-title">Панель управления</h3>
+                    <p class="gallery-description">Централизованное управление всеми процессами в одном месте</p>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <div class="gallery-image">
+                        <div class="screenshot screenshot-2">
+                            <div class="screenshot-content">
+                                <div class="screenshot-header">
+                                    <div class="screenshot-header-dots">
+                                        <span class="dot dot-red"></span>
+                                        <span class="dot dot-yellow"></span>
+                                        <span class="dot dot-green"></span>
+                                    </div>
+                                    <div class="screenshot-header-title">Аналитика</div>
+                                </div>
+                                <div class="screenshot-body">
+                                    <div class="screenshot-chart">
+                                        <div class="chart-header">
+                                            <div class="chart-title-section">
+                                                <h4 class="chart-title">Продажи за период</h4>
+                                                <span class="chart-period">Последние 7 дней</span>
+                                            </div>
+                                            <div class="chart-legend">
+                                                <span class="legend-item">
+                                                    <span class="legend-color" style="background: #6366f1;"></span>
+                                                    Текущий период
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div class="chart-container">
+                                            <div class="chart-bars-container">
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 35%"></div>
+                                                    <span class="chart-label">Пн</span>
+                                                </div>
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 65%"></div>
+                                                    <span class="chart-label">Вт</span>
+                                                </div>
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 50%"></div>
+                                                    <span class="chart-label">Ср</span>
+                                                </div>
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 80%"></div>
+                                                    <span class="chart-label">Чт</span>
+                                                </div>
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 55%"></div>
+                                                    <span class="chart-label">Пт</span>
+                                                </div>
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 90%"></div>
+                                                    <span class="chart-label">Сб</span>
+                                                </div>
+                                                <div class="chart-bar-item">
+                                                    <div class="chart-bar" style="height: 70%"></div>
+                                                    <span class="chart-label">Вс</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="chart-stats">
+                                            <div class="chart-stat-item">
+                                                <span class="stat-label-small">Всего</span>
+                                                <span class="stat-value-small">₽245K</span>
+                                            </div>
+                                            <div class="chart-stat-item">
+                                                <span class="stat-label-small">Рост</span>
+                                                <span class="stat-value-small positive">+18%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-badge">Analytics</div>
+                    </div>
+                    <h3 class="gallery-title">Аналитика и отчеты</h3>
+                    <p class="gallery-description">Визуализация данных и глубокие инсайты для принятия решений</p>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <div class="gallery-image">
+                        <div class="screenshot screenshot-3">
+                            <div class="screenshot-content">
+                                <div class="screenshot-header">
+                                    <div class="mobile-header">
+                                        <div class="mobile-time">9:41</div>
+                                        <div class="mobile-battery">🔋 100%</div>
+                                    </div>
+                                </div>
+                                <div class="screenshot-body">
+                                    <div class="screenshot-grid">
+                                        <div class="mobile-card">
+                                            <div class="mobile-card-icon">📱</div>
+                                            <div class="mobile-card-title">Приложение</div>
+                                            <div class="mobile-card-subtitle">Все функции в кармане</div>
+                                        </div>
+                                        <div class="mobile-card">
+                                            <div class="mobile-card-icon">🔔</div>
+                                            <div class="mobile-card-title">Уведомления</div>
+                                            <div class="mobile-card-subtitle">Мгновенные оповещения</div>
+                                        </div>
+                                        <div class="mobile-card">
+                                            <div class="mobile-card-icon">⚡</div>
+                                            <div class="mobile-card-title">Быстро</div>
+                                            <div class="mobile-card-subtitle">Мгновенный доступ</div>
+                                        </div>
+                                        <div class="mobile-card">
+                                            <div class="mobile-card-icon">🔒</div>
+                                            <div class="mobile-card-title">Безопасно</div>
+                                            <div class="mobile-card-subtitle">Защита данных</div>
+                                        </div>
+                                    </div>
+                                    <div class="mobile-bottom-nav">
+                                        <div class="nav-item active">
+                                            <span class="nav-icon">🏠</span>
+                                            <span class="nav-label">Главная</span>
+                                        </div>
+                                        <div class="nav-item">
+                                            <span class="nav-icon">📊</span>
+                                            <span class="nav-label">Статистика</span>
+                                        </div>
+                                        <div class="nav-item">
+                                            <span class="nav-icon">👤</span>
+                                            <span class="nav-label">Профиль</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-badge">Mobile</div>
+                    </div>
+                    <h3 class="gallery-title">Мобильное приложение</h3>
+                    <p class="gallery-description">Управление на ходу с любого устройства в любое время</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Выберите свой тариф</h2>
+                <p class="section-subtitle">Гибкие планы для любого размера бизнеса</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Старт</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">₽990</span>
+                            <span class="price-period">/месяц</span>
+                        </div>
+                        <p class="pricing-description">Идеально для начинающих</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ До 1,000 пользователей</li>
+                        <li>✓ Базовая аналитика</li>
+                        <li>✓ Email поддержка</li>
+                        <li>✓ 10GB хранилища</li>
+                    </ul>
+                    <button class="btn-pricing" data-plan="start">Выбрать план</button>
+                </div>
+                <div class="pricing-card pricing-featured" data-animate>
+                    <div class="pricing-badge">Популярный</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Профессионал</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">₽2,990</span>
+                            <span class="price-period">/месяц</span>
+                        </div>
+                        <p class="pricing-description">Для растущего бизнеса</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ До 10,000 пользователей</li>
+                        <li>✓ Продвинутая аналитика</li>
+                        <li>✓ Приоритетная поддержка</li>
+                        <li>✓ 100GB хранилища</li>
+                        <li>✓ API доступ</li>
+                    </ul>
+                    <button class="btn-pricing btn-pricing-featured" data-plan="pro">Выбрать план</button>
+                </div>
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name">Бизнес</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">₽9,990</span>
+                            <span class="price-period">/месяц</span>
+                        </div>
+                        <p class="pricing-description">Для крупных компаний</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Безлимитные пользователи</li>
+                        <li>✓ Персональная аналитика</li>
+                        <li>✓ Менеджер аккаунта</li>
+                        <li>✓ Безлимитное хранилище</li>
+                        <li>✓ Приоритетный API</li>
+                        <li>✓ Кастомные интеграции</li>
+                    </ul>
+                    <button class="btn-pricing" data-plan="business">Выбрать план</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="cta-bg-pattern"></div>
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">
+                    <span class="badge-icon">🚀</span>
+                    <span class="badge-text">Начните бесплатно сегодня</span>
+                </div>
+                <h2 class="cta-title">Готовы начать?</h2>
+                <p class="cta-subtitle">Присоединяйтесь к тысячам успешных компаний уже сегодня. Никаких скрытых платежей.</p>
+                <form class="email-form cta-form" id="ctaForm" action="php/submit.php" method="POST">
+                    <div class="form-wrapper">
+                        <div class="input-wrapper">
+                            <span class="input-icon">✉️</span>
+                            <input 
+                                type="email" 
+                                name="email" 
+                                placeholder="Введите ваш email" 
+                                required
+                                class="email-input"
+                            >
+                        </div>
+                        <button type="submit" class="btn-primary btn-large">
+                            <span class="btn-text">Начать бесплатно</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </form>
+                <div class="form-benefits">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✓</span>
+                        <span class="benefit-text">14 дней бесплатно</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✓</span>
+                        <span class="benefit-text">Без кредитной карты</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✓</span>
+                        <span class="benefit-text">Отмена в любой момент</span>
+                    </div>
+                </div>
+                <div class="cta-stats">
+                    <div class="cta-stat-item">
+                        <div class="cta-stat-number">10,000+</div>
+                        <div class="cta-stat-label">Довольных клиентов</div>
+                    </div>
+                    <div class="cta-stat-divider"></div>
+                    <div class="cta-stat-item">
+                        <div class="cta-stat-number">4.9/5</div>
+                        <div class="cta-stat-label">Рейтинг пользователей</div>
+                    </div>
+                    <div class="cta-stat-divider"></div>
+                    <div class="cta-stat-item">
+                        <div class="cta-stat-number">24/7</div>
+                        <div class="cta-stat-label">Поддержка</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🚀</span>
+                        <span class="logo-text">DigitalProduct</span>
+                    </div>
+                    <p class="footer-description">
+                        Премиум решение для создания и масштабирования вашего цифрового бизнеса.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-title">Продукт</h4>
+                        <ul>
+                            <li><a href="#features">Возможности</a></li>
+                            <li><a href="#pricing">Тарифы</a></li>
+                            <li><a href="#gallery">Галерея</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-title">Компания</h4>
+                        <ul>
+                            <li><a href="#">О нас</a></li>
+                            <li><a href="#">Блог</a></li>
+                            <li><a href="#">Карьера</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-title">Поддержка</h4>
+                        <ul>
+                            <li><a href="#">Помощь</a></li>
+                            <li><a href="#">Документация</a></li>
+                            <li><a href="#">Контакты</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DigitalProduct. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="pricingModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Закрыть">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be inserted by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <div class="success-content">
+            <span class="success-icon">✓</span>
+            <span class="success-text">Спасибо! Мы свяжемся с вами в ближайшее время.</span>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
